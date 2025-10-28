@@ -1,0 +1,42 @@
+.info-block {
+	padding: 14px 14px 14px 20px;
+	border-radius: 14px;
+}
+
+.info-block_color_white {
+	background-color: #ffffff;
+}
+
+.info-block_color_red {
+	background-color: #dd0000;
+}
+
+.info-block__title,
+.info-block__caption {
+	margin: 0;
+	font-size: 16px;
+	font-family: 'lato', sans-serif;
+
+	/* stylelint-disable-next-line declaration-property-unit-allowed-list */
+	line-height: 24px;
+}
+
+.info-block__title {
+	font-weight: 500;
+}
+
+.info-block_color_white .info-block__title {
+	color: #2f3747;
+}
+
+.info-block_color_white .info-block__caption {
+	color: rgb(26 43 77 / 60%);
+}
+
+.info-block_color_red .info-block__title {
+	color: #ffffff;
+}
+
+.info-block_color_red .info-block__caption {
+	color: rgb(255 255 255 / 85%);
+}
